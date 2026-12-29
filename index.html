@@ -396,7 +396,9 @@
     return Promise.resolve({ status: 'unavailable' });
   };
   const previous = window.instinctFile || {};
-  window.instinctFile = Object.freeze({ initialRoute: previous.initialRoute || '/', route: () => {}, asset: previous.asset, request });
+  const base = location.origin + location.pathname.replace(/[^/]*$/, '');
+  const asset = value => { try { return new URL(String(value).replace(/^\/+/, ''), base).href; } catch { return String(value); } };
+  window.instinctFile = Object.freeze({ initialRoute: previous.initialRoute || '/', route: () => {}, asset, request });
 })();
 </script>
 </body></html>
