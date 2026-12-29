@@ -7320,4 +7320,19 @@ html[data-exam-theme=night] .exam-breakdown-line td[data-count=total] {
     display: none;
   }
 }
+.exam-disclaimer {
+  margin-block-start: 18px;
+  padding-block-start: 14px;
+  border-block-start: 1px solid var(--exam-line);
+  color: var(--ds-ink-2);
+  font-size: 13.5px;
+  line-height: 1.8;
+}
+.exam-disclaimer p {
+  margin: 0;
+}
+.exam-disclaimer strong {
+  color: var(--ds-ink);
+  font-weight: 700;
+}
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/

@@ -383,8 +383,7 @@
  void loadStyles().then(loadScript).catch(() => send('load-failed', null));
  send('handshake', null);
  if (!nativeHost) send('modal-viewport', null);
-})();</script>
-<script>
+})();</script><script>
 (() => {
   const read = key => { try { return localStorage.getItem('instinct.file:' + key); } catch { return null; } };
   const write = (key, value) => { try { localStorage.setItem('instinct.file:' + key, value); return 'saved'; } catch { return 'unavailable'; } };

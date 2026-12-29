@@ -17525,7 +17525,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var historyDay = new Intl.DateTimeFormat("ar-SA-u-ca-gregory", { weekday: "long", timeZone: historyZone });
   var historyDate = new Intl.DateTimeFormat("ar-SA-u-ca-gregory", { year: "numeric", month: "numeric", day: "numeric", timeZone: historyZone });
   var historyTime = new Intl.DateTimeFormat("ar-SA-u-ca-gregory", { hour: "numeric", minute: "2-digit", timeZone: historyZone });
-  var updatedAt = "2026-12-29T23:58:00+03:00";
+  var updatedAt = "2026-12-30T02:43:00+03:00";
   var updatedDay = new Intl.DateTimeFormat("ar-SA-u-ca-gregory", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: historyZone });
   var updatedLabel = `${updatedDay.format(new Date(updatedAt))} \xB7 ${historyTime.format(new Date(updatedAt))}`;
   var historyKey = (id2) => id2 === "jeddah" ? "jeddah-final-results.v1" : `exam-${id2}-results.v1`;
@@ -18797,6 +18797,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(AnswerSections, { model, audio })
         ] })
       ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "exam-disclaimer", role: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { children: "\u0625\u062E\u0644\u0627\u0621 \u0645\u0633\u0624\u0648\u0644\u064A\u0629:" }),
+        " \u0647\u0630\u0647 \u0646\u0645\u0627\u0630\u062C \u0628\u0646\u064A\u062A \u0644\u0645\u0633\u0627\u0639\u062F\u0629 \u0627\u0644\u0637\u0644\u0628\u0629 \u0641\u064A \u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0629\u060C \u0648 \u0642\u062F \u062A\u0643\u0648\u0646 \u0628\u0639\u0636 \u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u063A\u064A\u0631 \u0635\u062D\u064A\u062D\u0629 \u0646\u0638\u0631\u0627 \u0644\u0627\u0633\u062A\u062E\u062F\u0627\u0645 \u0623\u062F\u0648\u0627\u062A \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A \u0641\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A. \u0644\u0630\u0627 \u064A\u0644\u0632\u0645 \u0627\u0644\u062A\u062D\u0642\u0642 \u0645\u0646 \u0627\u0644\u0645\u0639\u0644\u0645 \u0627\u0644\u0645\u062E\u062A\u0635 \u0644\u0644\u0645\u0627\u062F\u0629."
+      ] }) }),
       /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Xo, { children: [
         "\u0627\u0644\u0645\u0635\u062F\u0631: \u062A\u062C\u0645\u064A\u0639\u0627\u062A \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0627\u0644\u0645\u0631\u0643\u0632\u064A\u0629\u060C \u0627\u0644\u0635\u0641\u062D\u0627\u062A ",
         model.pages,
