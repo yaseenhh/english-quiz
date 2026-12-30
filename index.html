@@ -400,4 +400,35 @@
   window.instinctFile = Object.freeze({ initialRoute: previous.initialRoute || '/', route: () => {}, asset, request });
 })();
 </script>
+
+<script>
+/* GitHub Pages only: keep the disclaimer at the foot of every view, not just the menu. */
+(() => {
+  const hide = () => {
+    const original = document.querySelector('.exam-model-panel .exam-disclaimer');
+    if (original) original.style.display = 'none';
+    return original;
+  };
+  const install = () => {
+    const card = document.querySelector('.file-card');
+    if (!card) return false;
+    const original = hide();
+    if (!original) return false;
+    if (!card.querySelector(':scope > .exam-disclaimer')) {
+      const clone = original.cloneNode(true);
+      clone.style.display = '';
+      clone.setAttribute('data-pages-disclaimer', '');
+      card.appendChild(clone);
+    }
+    return true;
+  };
+  const start = () => {
+    if (!install()) return false;
+    const card = document.querySelector('.file-card');
+    new MutationObserver(install).observe(card, { childList: true });
+    return true;
+  };
+  const timer = setInterval(() => { if (start()) clearInterval(timer); }, 150);
+})();
+</script>
 </body></html>
