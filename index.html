@@ -389,7 +389,7 @@
   const write = (key, value) => { try { localStorage.setItem('instinct.file:' + key, value); return 'saved'; } catch { return 'unavailable'; } };
   const request = (method, params) => {
     try {
-      if (method === 'local.read') { const value = read(params.key); return Promise.resolve(value == null ? { status: 'memory' } : { status: 'saved', value }); }
+      if (method === 'local.read') { const value = read(params.key); return Promise.resolve(value == null ? { status: 'saved' } : { status: 'saved', value }); }
       if (method === 'local.write') { return Promise.resolve({ status: write(params.key, params.value) }); }
     } catch {}
     return Promise.resolve({ status: 'unavailable' });
